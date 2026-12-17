@@ -130,8 +130,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-17T15:52:03.480Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-17T16:11:08.422Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:52:03.480Z"
+  "lastSynced": "2026-12-17T16:11:08.422Z"
 }
