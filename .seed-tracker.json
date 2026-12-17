@@ -195,8 +195,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
       "lastSolvedAt": "2026-12-17T16:11:40.781Z"
+    },
+    "Q0.17": {
+      "questionId": "Q0.17",
+      "title": "Octal or Hexadecimal to Decimal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
+      "lastSolvedAt": "2026-12-17T16:11:47.841Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:11:40.781Z"
+  "lastSynced": "2026-12-17T16:11:47.841Z"
 }
