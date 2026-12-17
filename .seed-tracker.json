@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-17T15:51:59.147Z"
+    },
+    "Q0.22": {
+      "questionId": "Q0.22",
+      "title": "Print Float in Scientific Notation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
+      "lastSolvedAt": "2026-12-17T15:52:03.480Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:51:59.147Z"
+  "lastSynced": "2026-12-17T15:52:03.480Z"
 }
