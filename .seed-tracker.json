@@ -208,8 +208,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
       "lastSolvedAt": "2026-12-17T16:11:47.841Z"
+    },
+    "Q0.23": {
+      "questionId": "Q0.23",
+      "title": "Size of Integer in Bytes",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
+      "lastSolvedAt": "2026-12-17T16:11:58.286Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:11:53.177Z"
+  "lastSynced": "2026-12-17T16:11:58.287Z"
 }
