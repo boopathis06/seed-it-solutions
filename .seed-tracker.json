@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.2-print-newline-escape-sequence",
       "lastSolvedAt": "2026-12-17T14:38:25.221Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
+      "lastSolvedAt": "2026-12-17T14:38:33.100Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:38:25.221Z"
+  "lastSynced": "2026-12-17T14:38:33.100Z"
 }
