@@ -273,8 +273,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
       "lastSolvedAt": "2026-12-18T17:33:06.043Z"
+    },
+    "Q0.152": {
+      "questionId": "Q0.152",
+      "title": "Average of Array Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
+      "lastSolvedAt": "2026-12-23T14:33:29.925Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T17:33:06.043Z"
+  "lastSynced": "2026-12-23T14:33:29.925Z"
 }
