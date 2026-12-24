@@ -299,8 +299,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum",
       "lastSolvedAt": "2026-12-23T14:33:42.138Z"
+    },
+    "Q0.4": {
+      "questionId": "Q0.4",
+      "title": "Print Literal Backslash",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "lastSolvedAt": "2026-12-24T02:27:17.051Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T14:33:42.138Z"
+  "lastSynced": "2026-12-24T02:27:17.051Z"
 }
