@@ -507,8 +507,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.30-sort-four-integers",
       "lastSolvedAt": "2026-12-25T05:47:19.713Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-25T06:44:31.868Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T05:47:19.713Z"
+  "lastSynced": "2026-12-25T06:44:31.869Z"
 }
