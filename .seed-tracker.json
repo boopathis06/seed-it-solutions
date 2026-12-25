@@ -585,8 +585,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.39-day-of-week-from-number",
       "lastSolvedAt": "2026-12-25T07:56:13.792Z"
+    },
+    "Q0.42": {
+      "questionId": "Q0.42",
+      "title": "Student Grade Calculator",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.42-student-grade-calculator",
+      "lastSolvedAt": "2026-12-25T08:17:58.526Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T07:56:13.792Z"
+  "lastSynced": "2026-12-25T08:17:58.526Z"
 }
