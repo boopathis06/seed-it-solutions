@@ -598,8 +598,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.42-student-grade-calculator",
       "lastSolvedAt": "2026-12-25T08:17:58.526Z"
+    },
+    "Q0.49": {
+      "questionId": "Q0.49",
+      "title": "Find Cartesian Quadrant of Point",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point",
+      "lastSolvedAt": "2026-12-25T08:28:26.698Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T08:17:58.526Z"
+  "lastSynced": "2026-12-25T08:28:26.698Z"
 }
