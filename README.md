@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-52%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-26-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-26-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-53%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-27-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-26-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 52 solutions
+- **JAVA**: 53 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-25 | [Q0.87 - Half Diamond Consecutive Number Pattern](./Problems/Level-1/Math/Q0.87-half-diamond-consecutive-number-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.87-half-diamond-consecutive-number-pattern) |
 | 2026-12-25 | [Q0.72 - Solid Square Star Pattern](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) |
 | 2026-12-25 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
 | 2026-12-25 | [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-25 | [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.13-area-of-a-circle) |
 | 2026-12-25 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-25 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
-| 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.181-check-palindrome-number) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (52 Problems)</b></summary>
+<summary><b>Level 1 (53 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -91,6 +91,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.65 — Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) `Beginner` · java
 - [Q0.66 — Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) `Beginner` · java
 - [Q0.72 — Solid Square Star Pattern](./Problems/Level-1/Math/Q0.72-solid-square-star-pattern) `Beginner` · java
+- [Q0.87 — Half Diamond Consecutive Number Pattern](./Problems/Level-1/Math/Q0.87-half-diamond-consecutive-number-pattern) `Beginner` · java
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · java
 - [Q0.177 — Print First and Last Digits of a Number](./Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number) `Easy` · java
