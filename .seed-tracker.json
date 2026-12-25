@@ -403,8 +403,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
       "lastSolvedAt": "2026-12-25T05:03:00.343Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-25T05:03:53.402Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T05:03:00.343Z"
+  "lastSynced": "2026-12-25T05:03:53.402Z"
 }
