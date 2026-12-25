@@ -624,8 +624,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto",
       "lastSolvedAt": "2026-12-25T08:30:46.642Z"
+    },
+    "Q0.52": {
+      "questionId": "Q0.52",
+      "title": "Print Numbers from 1 to N",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n",
+      "lastSolvedAt": "2026-12-25T10:33:18.274Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T08:30:46.642Z"
+  "lastSynced": "2026-12-25T10:33:18.274Z"
 }
