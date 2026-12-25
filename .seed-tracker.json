@@ -390,8 +390,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-25T04:59:59.348Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
+      "lastSolvedAt": "2026-12-25T05:03:00.343Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T04:59:59.348Z"
+  "lastSynced": "2026-12-25T05:03:00.343Z"
 }
