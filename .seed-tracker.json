@@ -559,8 +559,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero",
       "lastSolvedAt": "2026-12-25T07:21:31.688Z"
+    },
+    "Q0.36": {
+      "questionId": "Q0.36",
+      "title": "Divisibility by 3 and 5 (Hi-Hello)",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello",
+      "lastSolvedAt": "2026-12-25T07:32:33.797Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T07:21:31.688Z"
+  "lastSynced": "2026-12-25T07:32:33.797Z"
 }
