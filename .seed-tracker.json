@@ -533,8 +533,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter",
       "lastSolvedAt": "2026-12-25T07:16:20.659Z"
+    },
+    "Q0.33": {
+      "questionId": "Q0.33",
+      "title": "Check if Two Numbers are Equal",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal",
+      "lastSolvedAt": "2026-12-25T07:18:02.485Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T07:16:20.659Z"
+  "lastSynced": "2026-12-25T07:18:02.485Z"
 }
