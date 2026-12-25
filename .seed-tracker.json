@@ -455,8 +455,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length",
       "lastSolvedAt": "2026-12-25T05:18:09.328Z"
+    },
+    "Q0.26": {
+      "questionId": "Q0.26",
+      "title": "Scan String Until Lowercase Letter",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter",
+      "lastSolvedAt": "2026-12-25T05:26:09.268Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T05:18:09.328Z"
+  "lastSynced": "2026-12-25T05:26:09.268Z"
 }
