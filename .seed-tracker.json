@@ -689,8 +689,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.87-half-diamond-consecutive-number-pattern",
       "lastSolvedAt": "2026-12-25T15:16:26.764Z"
+    },
+    "Q0.88": {
+      "questionId": "Q0.88",
+      "title": "Half Diamond Reverse Number Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.88-half-diamond-reverse-number-pattern",
+      "lastSolvedAt": "2026-12-25T15:22:35.925Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T15:16:26.764Z"
+  "lastSynced": "2026-12-25T15:22:35.925Z"
 }
