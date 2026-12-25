@@ -611,8 +611,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point",
       "lastSolvedAt": "2026-12-25T08:28:26.698Z"
+    },
+    "Q0.50": {
+      "questionId": "Q0.50",
+      "title": "Print 1 to N Using Goto",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto",
+      "lastSolvedAt": "2026-12-25T08:30:46.642Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T08:28:26.698Z"
+  "lastSynced": "2026-12-25T08:30:46.642Z"
 }
