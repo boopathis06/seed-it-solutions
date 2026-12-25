@@ -14,8 +14,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-25 | [Q0.180 - Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.180-reverse-an-integer) |
 | 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.181-check-palindrome-number) |
+| 2026-12-25 | [Q0.180 - Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.180-reverse-an-integer) |
 | 2026-12-24 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
 | 2026-12-24 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-23 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
