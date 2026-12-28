@@ -728,8 +728,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern",
       "lastSolvedAt": "2026-12-25T15:51:57.998Z"
+    },
+    "Q0.271": {
+      "questionId": "Q0.271",
+      "title": "Print Duplicate Characters in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
+      "lastSolvedAt": "2026-12-28T15:07:22.809Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T15:51:57.998Z"
+  "lastSynced": "2026-12-28T15:07:22.809Z"
 }
