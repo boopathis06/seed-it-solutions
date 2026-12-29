@@ -754,8 +754,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
       "lastSolvedAt": "2026-12-29T00:31:52.265Z"
+    },
+    "Q0.174": {
+      "questionId": "Q0.174",
+      "title": "Find Maximum Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
+      "lastSolvedAt": "2026-12-29T15:40:48.478Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T00:31:52.265Z"
+  "lastSynced": "2026-12-29T15:40:48.478Z"
 }
