@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-57%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-30-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-58%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-30-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 57 solutions
+- **JAVA**: 58 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-28 | [Q0.271 - Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) |
 | 2026-12-25 | [Q0.90 - Repeated N Digit Triangle Pattern](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.90-repeated-n-digit-triangle-pattern) |
 | 2026-12-25 | [Q0.89 - Half Diamond Suffix Number Pattern](./Problems/Level-1/Math/Q0.89-half-diamond-suffix-number-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.89-half-diamond-suffix-number-pattern) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-25 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
 | 2026-12-25 | [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) |
 | 2026-12-25 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
-| 2026-12-25 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (57 Problems)</b></summary>
+<summary><b>Level 1 (58 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -102,6 +102,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · java
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · java
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · java
+- [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · java
 
 </details>
 
